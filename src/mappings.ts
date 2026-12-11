@@ -81,6 +81,9 @@ export default {
   'freestar_pubfig.js': {
     'ubo': 'freestar_pubfig.js',
   },
+  'fundingchoices-reject.js': {
+    'ubo': 'fundingchoices-reject.js',
+  },
   'google-analytics_analytics.js': {
     'adg': 'google-analytics',
     'ubo': 'google-analytics_analytics.js',
@@ -278,6 +281,9 @@ export default {
     'adg': 'noopvmap-1.0',
     'ubo': 'noop-vmap1.xml',
   },
+  'optimizely.js': {
+    'ubo': 'optimizely.js',
+  },
   'outbrain-widget.js': {
     'ubo': 'outbrain-widget.js',
   },
@@ -315,6 +321,9 @@ export default {
   },
   'sensors-analytics.js': {
     'ubo': 'sensors-analytics.js',
+  },
+  'transcend-reject.js': {
+    'ubo': 'transcend-reject.js',
   },
   'MIME_TYPE_STUB.flv': {
     'ubo': 'MIME_TYPE_STUB.flv',
