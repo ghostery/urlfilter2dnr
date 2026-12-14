@@ -1,3 +1,30 @@
+# v2.1.2 (Mon Dec 14 2026)
+
+#### :bug: Bug Fix
+
+- fix: redirect rules pointing at undefined [#203](https://github.com/ghostery/urlfilter2dnr/pull/203) ([@chrmod](https://github.com/chrmod))
+
+#### :house: Internal
+
+- Update local assets [#204](https://github.com/ghostery/urlfilter2dnr/pull/204) (ghostery-adblocker-bot@users.noreply.github.com [@ghostery-adblocker-bot[bot]](https://github.com/ghostery-adblocker-bot[bot]))
+
+#### :nut_and_bolt: Dependencies
+
+- chore(deps): update dependencies, dnr-converter to v3 [#209](https://github.com/ghostery/urlfilter2dnr/pull/209) ([@smalluban](https://github.com/smalluban))
+- Chore(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 [#208](https://github.com/ghostery/urlfilter2dnr/pull/208) ([@dependabot[bot]](https://github.com/dependabot[bot]))
+- Chore(deps-dev): bump typescript-eslint from 8.72.2 to 8.73.0 [#207](https://github.com/ghostery/urlfilter2dnr/pull/207) ([@dependabot[bot]](https://github.com/dependabot[bot]))
+- Chore(deps-dev): bump @ghostery/trackerdb from 1.0.974 to 1.0.975 [#206](https://github.com/ghostery/urlfilter2dnr/pull/206) ([@dependabot[bot]](https://github.com/dependabot[bot]))
+
+#### Authors: 5
+
+- [@dependabot[bot]](https://github.com/dependabot[bot])
+- [@ghostery-adblocker-bot[bot]](https://github.com/ghostery-adblocker-bot[bot])
+- Dominik Lubański ([@smalluban](https://github.com/smalluban))
+- Ghostery Adblocker Bot (ghostery-adblocker-bot@users.noreply.github.com)
+- Krzysztof Modras ([@chrmod](https://github.com/chrmod))
+
+---
+
 # v2.1.1 (Mon Nov 16 2026)
 
 #### :bug: Bug Fix
